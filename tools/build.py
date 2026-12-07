@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the Include Me 4US CBO static site (all pages share one header and footer).
+"""Builds the INCLUDE ME 4US CBO static site (all pages share one header and footer).
 
 Edit the CONFIG block, then run:  python3 tools/build.py
 Pages are written to the repository root. Upload the root (or the zip) to public_html,
@@ -30,10 +30,10 @@ PUBLIC = False
 # ------------------------------------------------------------------------
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-NAME = "Include Me 4US"
-FULL = "Include Me 4US CBO"
+NAME = "INCLUDE ME 4US"
+FULL = "INCLUDE ME 4US CBO"
 TAGLINE = "Empowering children to understand governance, exercise their rights and shape their future."
-HELLO = "Hello Include Me 4US, "
+HELLO = "Hello INCLUDE ME 4US, "
 YEAR = "2026"
 e = html.escape
 
@@ -162,20 +162,20 @@ def values_band():
 def cta(title="Stand with Kenya’s children", text="Volunteer your time, give what you can, or bring us into your school or community. Every bit helps a child be heard."):
     return f"""<section><div class="wrap"><div class="cta reveal">
   <div><h2>{title}</h2><p>{text}</p></div>
-  <div class="btns" style="margin:0"><a class="btn btn-gold" href="get-involved.html">Get involved</a>{wa("WhatsApp us", HELLO + "I would like to support Include Me 4US.", "btn btn-line light")}</div>
+  <div class="btns" style="margin:0"><a class="btn btn-gold" href="get-involved.html">Get involved</a>{wa("WhatsApp us", HELLO + "I would like to support INCLUDE ME 4US.", "btn btn-line light")}</div>
 </div></div></section>"""
 
 
 # ------------------------------------------------------------------ pages
 def page_home():
     f = "index.html"
-    return head(f, "Home", "Include Me 4US CBO helps Kenyan children understand governance, know their rights and take part in the decisions that shape their future.") + f"""
+    return head(f, "Home", "INCLUDE ME 4US CBO helps Kenyan children understand governance, know their rights and take part in the decisions that shape their future.") + f"""
 <section class="hero" style="padding:0">
-  {pic("children-circle", "Children sitting together on the floor at an Include Me 4US gathering", eager=True, sizes="100vw")}
+  {pic("children-circle", "Children sitting together on the floor at an INCLUDE ME 4US gathering", eager=True, sizes="100vw")}
   <div class="wrap">
     <p class="tag">Community-based organisation · Kenya</p>
     <h1>Children are people too. <em>Include them.</em></h1>
-    <p>Kenya’s Constitution says power belongs to the people. Children are part of those people. Include Me 4US helps children understand how their country is governed, know their rights, and have a say in the decisions that shape their lives.</p>
+    <p>Kenya’s Constitution says power belongs to the people. Children are part of those people. INCLUDE ME 4US helps children understand how their country is governed, know their rights, and have a say in the decisions that shape their lives.</p>
     <div class="btns"><a class="btn btn-gold" href="get-involved.html">Get involved</a><a class="btn btn-line light" href="what-we-do.html">What we do</a></div>
   </div>
 </section>
@@ -217,7 +217,7 @@ def page_home():
   <div class="reveal">
     <span class="eyebrow">Our community</span>
     <h2>It starts in our own neighbourhood</h2>
-    <p class="lead">Include Me 4US is a community-based organisation. We begin with the children around us, in homes, churches and schools, and grow from there.</p>
+    <p class="lead">INCLUDE ME 4US is a community-based organisation. We begin with the children around us, in homes, churches and schools, and grow from there.</p>
     <p>We are just getting started, and we would love you to be part of it: as a volunteer, a donor, a partner school, or a parent who wants their child to grow up confident and informed.</p>
     <div class="btns"><a class="btn btn-gold" href="get-involved.html">Join us</a><a class="btn btn-line" href="about.html">Our story</a></div>
   </div>
@@ -238,11 +238,11 @@ def page_about():
   <div class="reveal">
     <span class="eyebrow">Who we are</span>
     <h2>A community organisation for Kenya’s children</h2>
-    <p class="lead">Include Me 4US CBO is a community-based organisation in Kenya. We believe children are not only the leaders of tomorrow. They are citizens today.</p>
+    <p class="lead">INCLUDE ME 4US CBO is a community-based organisation in Kenya. We believe children are not only the leaders of tomorrow. They are citizens today.</p>
     <p>Children make up a large share of Kenya’s people, yet decisions about their schools, safety and future are usually made without asking them. We want every child to understand how their country is run, to know their rights, and to have the confidence to speak up, so that the people in charge hear them.</p>
-    <p>The name says it all. <b>Include me</b>: every child deserves a seat at the table. <b>4US</b>: for all of us, because a country that listens to its children is better for everyone.</p>
+    <p>The name says it all. <b>INCLUDE ME</b>: every child deserves a seat at the table. <b>4US</b>: for all of us, because a country that listens to its children is better for everyone.</p>
   </div>
-  <div class="reveal" style="text-align:center"><img src="assets/img/logo.webp" alt="Include Me 4US CBO logo: children with a book, the sun and a government building, with the words Empowering Children to Understand Governance, Exercise Their Rights and Shape Their Future" width="900" height="900" loading="lazy" style="max-width:440px;margin:0 auto;border-radius:50%;background:#fff;box-shadow:0 20px 50px -24px rgba(13,26,74,.45)"></div>
+  <div class="reveal" style="text-align:center"><img src="assets/img/logo.webp" alt="INCLUDE ME 4US CBO logo: children with a book, the sun and a government building, with the words Empowering Children to Understand Governance, Exercise Their Rights and Shape Their Future" width="900" height="900" loading="lazy" style="max-width:440px;margin:0 auto;border-radius:50%;background:#fff;box-shadow:0 20px 50px -24px rgba(13,26,74,.45)"></div>
 </div></section>
 
 <section class="alt"><div class="wrap">
@@ -324,7 +324,7 @@ def page_work():
     <h2>Sitting together, learning together</h2>
     <p class="lead">Our sessions are relaxed and friendly. Children sit together, ask questions, play learning games and take turns to speak.</p>
     <p>No question is too small. Every answer is respected.</p>
-    <div class="btns">{wa("Invite us to your school or church", HELLO + "I would like to invite Include Me 4US to run a session at our school/church.", "btn btn-wa")}</div>
+    <div class="btns">{wa("Invite us to your school or church", HELLO + "I would like to invite INCLUDE ME 4US to run a session at our school/church.", "btn btn-wa")}</div>
   </div>
   <div class="clip reveal" style="aspect-ratio:auto;border-radius:var(--r)">{pic("children-circle", "Children sitting together on the floor during a session")}</div>
 </div></section>
@@ -338,7 +338,7 @@ def page_involved():
       <dt>M-Pesa Till</dt><dd>{tba(MPESA_TILL)}</dd>
       <dt>Bank</dt><dd>{tba(BANK)}</dd>
     </dl></div>"""
-    return head(f, "Get involved", "Volunteer, donate, partner or enrol your child with Include Me 4US CBO.") + f"""
+    return head(f, "Get involved", "Volunteer, donate, partner or enrol your child with INCLUDE ME 4US CBO.") + f"""
 <section class="page-hero"><div class="wrap">
   <span class="eyebrow gold">Get involved</span>
   <h1>Help a child be heard</h1>
@@ -355,17 +355,17 @@ def page_involved():
       <p>Your gift pays for learning materials, snacks for sessions, transport and venues. You can also give items.</p>
       {give}
       <ul><li>Books, stationery and children’s Constitution copies</li><li>Snacks and drinks for sessions</li><li>Chairs, mats or a projector</li></ul>
-      {wa("Talk to us about giving", HELLO + "I would like to donate to Include Me 4US. ")}</div>
+      {wa("Talk to us about giving", HELLO + "I would like to donate to INCLUDE ME 4US. ")}</div>
     <div class="way reveal" id="partner"><span class="k">Work with us</span><h3>Partner</h3>
       <p>Schools, churches, community groups, county offices and organisations that care about children: let’s reach more children together.</p>
       <ul><li>Host a governance club or forum</li><li>Invite children’s views into public participation</li><li>Support a programme or event</li></ul>
-      {wa("Partner with us", HELLO + "I represent an organisation and would like to partner with Include Me 4US. ")}</div>
+      {wa("Partner with us", HELLO + "I represent an organisation and would like to partner with INCLUDE ME 4US. ")}</div>
     <div class="way reveal" id="parents"><span class="k">For families</span><h3>Bring your child</h3>
       <p>Parents and guardians: if you want your child to grow up confident, informed and kind, bring them along. Sessions are free.</p>
       <ul><li>Fun, safe and supervised</li><li>We ask your consent before any photo</li><li>You are welcome to sit in</li></ul>
       {wa("Ask about sessions", HELLO + "I am a parent/guardian and would like my child to join your sessions. ")}</div>
   </div>
-  <p class="note">Include Me 4US is a community-based organisation in Kenya. We will publish how donations are used once our first programmes run.</p>
+  <p class="note">INCLUDE ME 4US is a community-based organisation in Kenya. We will publish how donations are used once our first programmes run.</p>
 </div></section>
 
 <section class="alt"><div class="wrap split rev">
@@ -373,17 +373,17 @@ def page_involved():
   <div class="reveal">
     <span class="eyebrow">Spread the word</span>
     <h2>No money? Share this page.</h2>
-    <p class="lead">Tell a teacher, a pastor, a parent or a leader about Include Me 4US. One conversation can open the door for many children.</p>
+    <p class="lead">Tell a teacher, a pastor, a parent or a leader about INCLUDE ME 4US. One conversation can open the door for many children.</p>
     <div class="btns"><a class="btn btn-wa" href="#" data-share>{WA_SVG}Share on WhatsApp</a></div>
   </div>
 </div></section>
-<script>document.querySelectorAll("[data-share]").forEach(function(a){{a.href="https://wa.me/?text="+encodeURIComponent("Include Me 4US helps Kenyan children understand governance, know their rights and be heard. Have a look: "+location.origin+location.pathname.replace(/[^/]*$/,""));a.target="_blank";a.rel="noopener";}});</script>
+<script>document.querySelectorAll("[data-share]").forEach(function(a){{a.href="https://wa.me/?text="+encodeURIComponent("INCLUDE ME 4US helps Kenyan children understand governance, know their rights and be heard. Have a look: "+location.origin+location.pathname.replace(/[^/]*$/,""));a.target="_blank";a.rel="noopener";}});</script>
 """ + foot()
 
 
 def page_contact():
     f = "contact.html"
-    return head(f, "Contact", "Talk to Include Me 4US CBO on WhatsApp, phone or email.") + f"""
+    return head(f, "Contact", "Talk to INCLUDE ME 4US CBO on WhatsApp, phone or email.") + f"""
 <section class="page-hero"><div class="wrap">
   <span class="eyebrow gold">Contact</span>
   <h1>Talk to us</h1>

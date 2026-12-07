@@ -57,7 +57,7 @@
     if (pre) { var pb = f.querySelector('.chips button[data-topic="' + pre + '"]'); if (pb) pb.click(); }
     f.addEventListener("submit", function (ev) {
       ev.preventDefault();
-      var d = new FormData(f), lines = ["Hello Include Me 4US,"];
+      var d = new FormData(f), lines = ["Hello INCLUDE ME 4US,"];
       if (topic) lines.push("I would like to " + topic + ".");
       if (d.get("name")) lines.push("My name: " + d.get("name"));
       if (d.get("who")) lines.push("I am: " + d.get("who"));
