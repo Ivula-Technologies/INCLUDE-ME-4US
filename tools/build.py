@@ -9,8 +9,8 @@ import html, json, os
 
 # ----------------------------------------------------------------- CONFIG
 # Leave a value empty ("") until it is confirmed. Empty values show as "To be added".
-WHATSAPP = ""        # international format, digits only, e.g. "254712345678"
-PHONE = ""           # as people should see it, e.g. "0712 345 678"
+WHATSAPP = "254784438040"      # international format, digits only, e.g. "254712345678"
+PHONE = "0784 438 040"      # as people should see it, e.g. "0712 345 678"
 EMAIL = ""           # e.g. "info@includeme4us.org"
 LOCATION = ""        # e.g. "Kiambu County, Kenya"
 MAP_LINK = ""        # Google Maps share link
