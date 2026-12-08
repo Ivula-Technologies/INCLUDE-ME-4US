@@ -22,7 +22,7 @@ BANK = ""            # e.g. "Bank name, branch, account name, account number"
 FACEBOOK = "https://www.facebook.com/share/p/1G92mX1dTW/"  # full URLs
 INSTAGRAM = ""
 TIKTOK = ""
-X = ""
+X = "https://x.com/Includeme4usMe"
 DOMAIN = ""          # e.g. "https://includeme4us.org" (used for share previews)
 # Keep False until every guardian of the children in the photos and video has given
 # written consent. While False, search engines are asked not to list the site.
